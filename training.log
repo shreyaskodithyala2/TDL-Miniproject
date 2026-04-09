@@ -1,0 +1,67 @@
+Found 16 files in dataset_split/training/
+Training on 13 bearings.
+Validating on 3 bearings.
+
+Creating datasets (this may take a moment)...
+Total training windows: 31967
+Total validation windows: 7377
+
+Using compute device: mps
+
+Starting training...
+Epoch 1/100:
+  Train Loss: 0.2783 | Train Accuracy: 0.9363
+  Validation Loss: 6.7416 | Validation Accuracy: 0.4442 | Validation MAE: 0.3825
+  [*] Model improved. Saved checkpoint to best_model.pth.
+Epoch 2/100:
+  Train Loss: 0.0936 | Train Accuracy: 0.9849
+  Validation Loss: 4.3991 | Validation Accuracy: 0.5554 | Validation MAE: 0.3589
+  [*] Model improved. Saved checkpoint to best_model.pth.
+Epoch 3/100:
+  Train Loss: 0.0735 | Train Accuracy: 0.9903
+  Validation Loss: 5.7998 | Validation Accuracy: 0.5554 | Validation MAE: 0.4534
+Epoch 4/100:
+  Train Loss: 0.0574 | Train Accuracy: 0.9939
+  Validation Loss: 2.8517 | Validation Accuracy: 0.5567 | Validation MAE: 0.3171
+  [*] Model improved. Saved checkpoint to best_model.pth.
+Epoch 5/100:
+  Train Loss: 0.0531 | Train Accuracy: 0.9954
+  Validation Loss: 5.7972 | Validation Accuracy: 0.4442 | Validation MAE: 0.4112
+Epoch 6/100:
+  Train Loss: 0.0484 | Train Accuracy: 0.9962
+  Validation Loss: 5.2541 | Validation Accuracy: 0.4444 | Validation MAE: 0.4260
+Epoch 7/100:
+  Train Loss: 0.0654 | Train Accuracy: 0.9919
+  Validation Loss: 6.5039 | Validation Accuracy: 0.4442 | Validation MAE: 0.4918
+Epoch 8/100:
+  Train Loss: 0.0432 | Train Accuracy: 0.9967
+  Validation Loss: 5.5848 | Validation Accuracy: 0.5554 | Validation MAE: 0.3865
+Epoch 9/100:
+  Train Loss: 0.0571 | Train Accuracy: 0.9933
+  Validation Loss: 5.3140 | Validation Accuracy: 0.5554 | Validation MAE: 0.3937
+Epoch 10/100:
+  Train Loss: 0.0403 | Train Accuracy: 0.9977
+  Validation Loss: 5.2017 | Validation Accuracy: 0.5554 | Validation MAE: 0.3810
+Epoch 11/100:
+  Train Loss: 0.0393 | Train Accuracy: 0.9972
+  Validation Loss: 4.5799 | Validation Accuracy: 0.5552 | Validation MAE: 0.4087
+Epoch 12/100:
+  Train Loss: 0.0461 | Train Accuracy: 0.9958
+  Validation Loss: 5.9200 | Validation Accuracy: 0.4442 | Validation MAE: 0.4087
+Epoch 13/100:
+  Train Loss: 0.0448 | Train Accuracy: 0.9965
+  Validation Loss: 3.9424 | Validation Accuracy: 0.5554 | Validation MAE: 0.3690
+Epoch 14/100:
+  Train Loss: 0.0403 | Train Accuracy: 0.9967
+  Validation Loss: 4.5099 | Validation Accuracy: 0.5554 | Validation MAE: 0.4037
+  [!] Early stopping triggered. No improvement for 10 epochs.
+
+Saved training curves to 'training_curves.png'
+
+Evaluating best saved model...
+====================================
+FINAL EVALUATION ON VALIDATION SET
+  Final Validation Loss: 2.8517
+  Final Validation Accuracy: 0.5567
+  Final Validation MAE: 0.3171
+====================================
